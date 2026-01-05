@@ -1,0 +1,11 @@
+services:
+  my-todos:
+    image: my-todos
+    ports:
+      - "8080:8080"
+    volumes:
+      - todo-data:/app/data
+    user: "0"
+
+volumes:
+  todo-data:
